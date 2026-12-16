@@ -1,0 +1,106 @@
+[
+  {
+    "username": "torvalds",
+    "status": "success",
+    "public_repos": 13,
+    "followers": 333990,
+    "top_repos": [
+      {
+        "name": "linux",
+        "stars": 256914,
+        "language": "C"
+      },
+      {
+        "name": "GuitarPedal",
+        "stars": 2559,
+        "language": "C"
+      },
+      {
+        "name": "AudioNoise",
+        "stars": 4550,
+        "language": "C"
+      }
+    ],
+    "error": null
+  },
+  {
+    "username": "octocat",
+    "status": "success",
+    "public_repos": 8,
+    "followers": 25633,
+    "top_repos": [
+      {
+        "name": "Hello-World",
+        "stars": 4089,
+        "language": "Unknown"
+      },
+      {
+        "name": "Spoon-Knife",
+        "stars": 14348,
+        "language": "HTML"
+      },
+      {
+        "name": "git-consortium",
+        "stars": 645,
+        "language": "Unknown"
+      }
+    ],
+    "error": null
+  },
+  {
+    "username": "gvanrossum",
+    "status": "success",
+    "public_repos": 29,
+    "followers": 27569,
+    "top_repos": [
+      {
+        "name": "cpython",
+        "stars": 273,
+        "language": "Python"
+      },
+      {
+        "name": "pyxl3",
+        "stars": 167,
+        "language": "Python"
+      },
+      {
+        "name": "gvanrossum.github.io",
+        "stars": 23,
+        "language": "HTML"
+      }
+    ],
+    "error": null
+  },
+  {
+    "username": "karpathy",
+    "status": "success",
+    "public_repos": 63,
+    "followers": 238059,
+    "top_repos": [
+      {
+        "name": "autoresearch",
+        "stars": 102407,
+        "language": "Python"
+      },
+      {
+        "name": "llm.c",
+        "stars": 31725,
+        "language": "Cuda"
+      },
+      {
+        "name": "makemore",
+        "stars": 4651,
+        "language": "Python"
+      }
+    ],
+    "error": null
+  },
+  {
+    "username": "this_user_does_not_exist_999",
+    "status": "failed",
+    "public_repos": 0,
+    "followers": 0,
+    "top_repos": [],
+    "error": "Client error '404 Not Found' for url 'https://api.github.com/users/this_user_does_not_exist_999'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+]
